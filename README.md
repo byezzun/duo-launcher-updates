@@ -2,7 +2,7 @@
 
 DUO Launcher is a home launcher for Carlinkit and compatible Android AI Boxes that runs two apps side by side on the car screen. This repository holds the AI Box APK releases and the signed update feed only; it does not contain the app source code.
 
-Latest version: **1.9.1** · [Download the AI Box APK](https://github.com/byezzun/duo-launcher-updates/releases/download/v1.9.1/duo-launcher-aibox-1.9.1.apk). Keeps apps shared by both presets running during preset switches and defers automatic recovery while a browser covers DUO for sign-in. Carlinkit navigation and browser sign-in still need real-device verification.
+Latest version: **1.9.2** · [Download the AI Box APK](https://github.com/byezzun/duo-launcher-updates/releases/download/v1.9.2/duo-launcher-aibox-1.9.2.apk). Fixes hosted apps failing to fill the new pane when switching between presets with different ratios. Real-device route continuity and browser sign-in still need verification.
 
 ## Screenshots
 
@@ -40,7 +40,7 @@ Running apps inside DUO needs the required system privileges and matching device
 
 Carlinkit 및 호환 AI Box를 위한 APK와 서명된 업데이트 정보입니다. 앱 소스 코드는 포함하지 않습니다.
 
-최신 버전: **1.9.1** · [AI Box APK 다운로드](https://github.com/byezzun/duo-launcher-updates/releases/download/v1.9.1/duo-launcher-aibox-1.9.1.apk). 프리셋 전환 전후의 공통 앱은 기존 실행 상태를 유지합니다. 브라우저 인증으로 DUO 화면이 가려진 동안에는 자동 복구를 보류합니다. 카링킷 실기기의 내비 경로 유지와 인증 후 복귀는 추가 확인이 필요합니다. 6225에서 종료나 멈춤이 발생하면 설정에서 진단 보내기를 이용해 주세요.
+최신 버전: **1.9.2** · [AI Box APK 다운로드](https://github.com/byezzun/duo-launcher-updates/releases/download/v1.9.2/duo-launcher-aibox-1.9.2.apk). 비율이 다른 프리셋을 열 때 네이버 지도 같은 공통 앱이 새 칸을 채우도록 수정했습니다. 카링킷 실기기의 내비 경로 유지와 인증 후 복귀는 추가 확인이 필요합니다. 6225에서 종료나 멈춤이 발생하면 설정에서 진단 보내기를 이용해 주세요.
 
 위 스크린샷과 사용 안내 화면은 DUO의 실제 화면 코드를 PC에서 그린 이미지입니다. 차량에서는 각 영역에 실제 앱 화면이 나오며, 여기서는 예시 앱 아이콘으로 표시했습니다. 독의 경고 표시는 PC 환경에 시스템 권한이 없어서 보입니다. 앱 안의 사용 안내는 기기 언어에 따라 한국어로도 나옵니다.
 
