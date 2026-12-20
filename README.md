@@ -2,7 +2,7 @@
 
 DUO Launcher is a home launcher for Carlinkit and compatible Android AI Boxes that runs two apps side by side on the car screen. This repository holds the AI Box APK releases and the signed update feed only; it does not contain the app source code.
 
-Latest version: **2.1.7** · [Download the AI Box APK](https://github.com/byezzun/duo-launcher-updates/releases/download/v2.1.7/duo-launcher-aibox-2.1.7.apk). Stabilizes keyboard layout, reduces work during taps and enlarges the dock reveal area.
+Latest version: **2.1.8** · [Download the AI Box APK](https://github.com/byezzun/duo-launcher-updates/releases/download/v2.1.8/duo-launcher-aibox-2.1.8.apk). Improves keyboard focus during search and typing.
 
 ## Screenshots
 
@@ -40,7 +40,7 @@ Running apps inside DUO needs the required system privileges and matching device
 
 Carlinkit 및 호환 AI Box를 위한 APK와 서명된 업데이트 정보입니다. 앱 소스 코드는 포함하지 않습니다.
 
-최신 버전: **2.1.7** · [AI Box APK 다운로드](https://github.com/byezzun/duo-launcher-updates/releases/download/v2.1.7/duo-launcher-aibox-2.1.7.apk). 키보드가 열릴 때 앱 화면 크기를 유지하고 터치 처리 부담을 줄였습니다. 숨긴 독을 여는 영역도 넓혔습니다.
+최신 버전: **2.1.8** · [AI Box APK 다운로드](https://github.com/byezzun/duo-launcher-updates/releases/download/v2.1.8/duo-launcher-aibox-2.1.8.apk). 검색창을 열거나 첫 글자를 입력할 때 키보드가 사라지는 현상을 줄이도록 입력 처리를 개선했습니다.
 
 위 스크린샷과 사용 안내 화면은 DUO의 실제 화면 코드를 PC에서 그린 이미지입니다. 차량에서는 각 영역에 실제 앱 화면이 나오며, 여기서는 예시 앱 아이콘으로 표시했습니다. 독의 경고 표시는 PC 환경에 시스템 권한이 없어서 보입니다. 앱 안의 사용 안내는 기기 언어에 따라 한국어로도 나옵니다.
 
